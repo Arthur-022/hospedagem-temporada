@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edifício Luma Boechat | Temporada em Piúma, ES</title>
+<meta name="description" content="Apartamentos para temporada em Piúma, ES: 2 quartos, 2 banheiros, até 8 pessoas, a 10 minutos da praia. Reserve direto com a Patrícia pelo WhatsApp.">
+<meta property="og:title" content="Edifício Luma Boechat · Temporada em Piúma, ES">
+<meta property="og:description" content="2 quartos, 2 banheiros, até 8 pessoas, 10 minutos da praia. Reserve direto e pague menos.">
+<meta property="og:image" content="fotos/foto-02.jpg">
+<meta name="theme-color" content="#0a3a40">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep:#0a3a40;      /* mar profundo: marca */
+    --deep-2:#0f4a51;
+    --sea:#13706f;       /* verde-mar */
+    --sea-soft:#e3f0ee;
+    --sand:#e9b949;      /* areia dourada: destaque */
+    --sand-soft:#fbf1d6;
+    --bg:#f3f6f5;
+    --ink:#10292c;
+    --muted:#4f6467;
+    --line:#d9e3e1;
+    --wa:#25d366;
+    --r-lg:28px; --r-md:18px; --r-sm:12px;
+    --nav-h:112px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button,input,select,textarea{font:inherit;color:inherit}
+  :focus-visible{outline:3px solid var(--sand);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.1;letter-spacing:-.025em;font-weight:800}
+  h2{font-size:clamp(2rem,3.6vw,2.75rem);margin-bottom:.45em}
+  h3{font-size:1.2rem;letter-spacing:-.01em}
+  .lead{color:var(--muted);font-size:1.12rem;max-width:62ch}
+  .section{padding:96px 0}
+  .ic{width:22px;height:22px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ---------- Navegação ---------- */
+  .nav{position:sticky;top:0;z-index:40;background:rgba(10,58,64,.96);backdrop-filter:blur(10px);color:#fff}
+  .nav-top{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:-.02em;font-size:1.05rem;line-height:1.2}
+  .brand-mark{width:34px;height:34px;border-radius:10px;background:var(--sand);display:grid;place-items:center;color:var(--deep)}
+  .brand-mark svg{width:20px;height:20px}
+  .brand small{display:block;font-weight:500;font-size:.75rem;opacity:.7;letter-spacing:0}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--sand);color:var(--deep);font-weight:700;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.92rem}
+  .nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{text-decoration:none;font-weight:600;font-size:.94rem;padding:7px 14px;border-radius:999px;white-space:nowrap;opacity:.82;transition:background .2s,opacity .2s}
+  .nav-links a:hover{opacity:1;background:rgba(255,255,255,.08)}
+  .nav-links a.active{opacity:1;background:rgba(255,255,255,.14)}
+
+  /* ---------- Hero ---------- */
+  .hero{background:radial-gradient(120% 90% at 85% 10%,#16626a 0%,var(--deep) 55%);color:#fff;overflow:hidden;position:relative}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:96px}
+  .hero h1{font-size:clamp(2.4rem,5vw,4.1rem);margin-bottom:22px}
+  .hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+  .hero h1 .line span{display:inline-block}
+  @media (min-width:621px){.hero h1 .line span{white-space:nowrap}}
+  .hero h1 .soft{color:#9fd3cc;font-weight:600}
+  .hero p.sub{font-size:1.18rem;max-width:44ch;opacity:.88;margin-bottom:34px}
+  .facts{display:flex;flex-wrap:wrap;gap:22px 34px;margin-bottom:38px}
+  .fact{display:flex;align-items:center;gap:14px}
+  .fact-ic{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;color:var(--sand)}
+  .fact b{display:block;font-weight:700;line-height:1.25}
+  .fact span{font-size:.9rem;opacity:.7}
+  .actions{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:15px 28px;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-sand{background:var(--sand);color:var(--deep);box-shadow:0 10px 28px rgba(233,185,73,.28)}
+  .btn-sand:hover{background:#f1c55e}
+  .btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-deep{background:var(--deep);color:#fff}
+  .btn-deep:hover{background:var(--deep-2)}
+  .btn-wa{background:var(--wa);color:#063a1d}
+
+  .hero-visual{position:relative}
+  .hero-photo{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+  .hero-photo img{width:100%;height:115%;object-fit:cover}
+
+  /* ---------- Faixa de condições especiais ---------- */
+  .deal{background:var(--sand);color:var(--deep)}
+  .deal .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+  .deal p{font-size:clamp(1.15rem,2.2vw,1.5rem);font-weight:800;letter-spacing:-.02em;max-width:40ch;line-height:1.25}
+
+
+  /* ---------- Apartamentos (abas) ---------- */
+  .panel{background:#fff;border-radius:var(--r-lg);padding:40px;box-shadow:0 1px 0 var(--line),0 24px 60px rgba(10,58,64,.06)}
+  .tabs{display:inline-flex;background:var(--bg);border-radius:999px;padding:6px;gap:4px;margin-bottom:34px}
+  .tabs button{border:0;background:none;padding:12px 26px;border-radius:999px;font-weight:700;cursor:pointer;color:var(--muted)}
+  .tabs button[aria-selected="true"]{background:var(--deep);color:#fff}
+  .apt{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+  .apt[hidden]{display:none}
+  .apt img{border-radius:var(--r-md);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .apt h3{font-size:1.7rem;margin-bottom:10px;letter-spacing:-.02em}
+  .apt p{color:var(--muted);margin-bottom:22px}
+  .apt ul{list-style:none;display:grid;gap:12px;margin-bottom:28px}
+  .apt li{display:flex;gap:12px;align-items:center;font-weight:500}
+  .apt li .ic{color:var(--sea)}
+  .apt li.no{opacity:.6}
+  .intro{margin-bottom:34px}
+  .apt .unit{display:inline-block;background:var(--sand-soft);color:#7a5a00;font-weight:700;font-size:.85rem;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+
+  /* ---------- Fotos ---------- */
+  .gallery-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+  .gallery-head p{color:var(--muted);max-width:46ch}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+  .gallery button{border:0;padding:0;cursor:zoom-in;border-radius:var(--r-sm);overflow:hidden;background:#dfe6e5;position:relative}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .gallery button:hover img{transform:scale(1.04)}
+  .gallery .t{grid-row:span 2}
+  .gallery .w{grid-column:span 2}
+  .gallery button span{position:absolute;left:10px;bottom:10px;background:rgba(10,58,64,.82);color:#fff;font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;opacity:0;transform:translateY(4px);transition:.25s}
+  .gallery button:hover span,.gallery button:focus-visible span{opacity:1;transform:none}
+  .tour{display:grid;grid-template-columns:380px 1fr;gap:56px;align-items:center;margin-top:72px}
+  .tour video{width:100%;border-radius:var(--r-lg);background:#000;display:block;max-height:620px}
+
+  .lightbox{position:fixed;inset:0;background:rgba(6,26,29,.95);display:none;align-items:center;justify-content:center;z-index:100}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:92vw;max-height:84vh;border-radius:12px}
+  .lb-btn{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:1.5rem;cursor:pointer;display:grid;place-items:center}
+  .lb-btn:hover{background:rgba(255,255,255,.22)}
+  .lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:18px;top:50%;transform:translateY(-50%)}
+  .lb-close{right:18px;top:18px}
+  .lb-cap{position:absolute;bottom:20px;color:#fff;opacity:.8;font-size:.92rem}
+
+  /* ---------- Comodidades ---------- */
+  .amen-wrap{background:var(--deep);color:#fff;border-radius:var(--r-lg);padding:64px 56px}
+  .amen-wrap .lead{color:rgba(255,255,255,.75)}
+  .amen{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:28px}
+  .amen div{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid rgba(255,255,255,.12);font-weight:500}
+  .amen .ic{color:var(--sand)}
+  .amen .no{opacity:.65}
+
+  /* ---------- Piúma ---------- */
+  .city{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .places{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .place{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:24px}
+  .place .ic{color:var(--sea);margin-bottom:14px;width:28px;height:28px}
+  .place p{color:var(--muted);font-size:.95rem;margin-top:6px}
+
+  /* ---------- Avaliações ---------- */
+  .reviews-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+  .score{display:flex;align-items:center;gap:14px}
+  .score b{font-size:3rem;letter-spacing:-.04em;line-height:1}
+  .score .stars{color:#e3a521;letter-spacing:2px}
+  .score small{color:var(--muted);display:block}
+  .reviews{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
+  .review{flex:0 0 330px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:26px;display:flex;flex-direction:column;gap:16px}
+  .review .stars{color:#e3a521;letter-spacing:2px}
+  .review p{flex:1}
+  .review footer{display:flex;align-items:center;gap:12px;font-weight:700;font-size:.95rem}
+  .avatar{width:38px;height:38px;border-radius:50%;background:var(--sea-soft);color:var(--sea);display:grid;place-items:center;font-weight:800;flex:none}
+
+  /* ---------- Reserva ---------- */
+  .book{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:stretch}
+  .offer{background:var(--deep);color:#fff;border-radius:var(--r-lg);padding:48px 44px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .offer::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;right:-120px;bottom:-140px;background:radial-gradient(circle,rgba(233,185,73,.35),transparent 70%)}
+  .offer .badge{align-self:flex-start;background:var(--sand);color:var(--deep);font-weight:800;font-size:.85rem;padding:7px 14px;border-radius:999px;margin-bottom:22px}
+  .offer h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+  .offer p{opacity:.82;margin-bottom:26px}
+  .offer ul{list-style:none;display:grid;gap:12px;margin-bottom:34px}
+  .offer li{display:flex;gap:12px;align-items:center;font-weight:600}
+  .offer li .ic{color:var(--sand)}
+  .host{margin-top:auto;display:flex;align-items:center;gap:14px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);position:relative;z-index:1}
+  .offer > .btn{align-self:flex-start;position:relative;z-index:1;margin-bottom:34px}
+  .host .avatar{background:var(--sand);color:var(--deep);width:48px;height:48px;font-size:1.2rem}
+  .host small{display:block;opacity:.7}
+
+  form.panel h3{font-size:1.5rem;margin-bottom:6px;letter-spacing:-.02em}
+  form.panel > p{color:var(--muted);margin-bottom:26px;font-size:.95rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .field.full{grid-column:1/-1}
+  .field label{font-weight:600;font-size:.9rem}
+  .field input,.field select,.field textarea{border:1.5px solid var(--line);border-radius:var(--r-sm);padding:13px 14px;background:var(--bg);transition:border-color .2s,background .2s;width:100%}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sea);background:#fff}
+  .field textarea{min-height:92px;resize:vertical}
+  .form-error{color:#b3261e;font-weight:600;font-size:.92rem;margin-top:14px;min-height:1.2em}
+  form .btn{width:100%;margin-top:6px;padding:17px}
+  .fine{color:var(--muted);font-size:.85rem;margin-top:14px;text-align:center}
+
+  /* ---------- Localização ---------- */
+  .loc{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;margin-top:28px}
+  .loc-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:36px;display:flex;flex-direction:column;gap:18px}
+  .loc-card .row{display:flex;gap:14px}
+  .loc-card .row .ic{color:var(--sea);margin-top:3px}
+  .loc-card a.link{font-weight:700;color:var(--sea)}
+  .map{border-radius:var(--r-lg);overflow:hidden;min-height:340px;background:#dfe6e5}
+  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+
+  footer.site{background:var(--deep);color:rgba(255,255,255,.8);padding:48px 0 120px;margin-top:96px;font-size:.95rem}
+  footer.site .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer.site b{color:#fff}
+
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25);transition:transform .2s}
+  .wa-float:hover{transform:scale(1.07)}
+  .wa-float svg{width:30px;height:30px}
+
+  @media (max-width:960px){
+    .hero .wrap,.apt,.city,.book,.loc,.tour{grid-template-columns:1fr}
+    .hero .wrap{padding-top:48px;gap:48px}
+    .hero-photo{aspect-ratio:4/3}
+    .amen{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+    .tour video{max-width:420px}
+  }
+  @media (max-width:620px){
+    body{font-size:16px}
+    .section{padding:68px 0}
+    .wrap{padding:0 18px}
+    .nav-cta{display:none}
+    .panel{padding:26px 20px}
+    .amen-wrap{padding:44px 24px}
+    .amen{grid-template-columns:1fr}
+    .places,.fields{grid-template-columns:1fr}
+    .offer{padding:38px 26px}
+    .tabs{display:flex}
+    .tabs button{flex:1;padding:12px 10px;font-size:.92rem}
+    .gallery button span{opacity:1;transform:none}
+    .review{flex-basis:84%}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></symbol>
+  <symbol id="i-shell" viewBox="0 0 24 24"><path d="M12 21c-4.5 0-8-3-8-7.5C4 8 8 3 12 3s8 5 8 10.5C20 18 16.5 21 12 21z"/><path d="M12 21V8M12 21l-4-11M12 21l4-11M12 21 5.5 13M12 21l6.5-8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.6.2 4.4 1.9 5 5.4"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 15c2 0 2-1.5 4-1.5S8 15 10 15s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><path d="M2 19.5c2 0 2-1.5 4-1.5s2 1.5 4 1.5 2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/><circle cx="16" cy="6.5" r="3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2.5A2.5 2.5 0 0 0 18.5 9H11v5"/><circle cx="7" cy="11" r="1.8"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V5.5A1.5 1.5 0 0 1 9 5.5M7 19l-1 2M17 19l1 2"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></symbol>
+  <symbol id="i-pot" viewBox="0 0 24 24"><path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6zM2 10h20M9 6.5c0-1 .8-1.5.8-2.5M14 6.5c0-1 .8-1.5.8-2.5"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19.2" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-shower" viewBox="0 0 24 24"><path d="M5 21V8a4 4 0 0 1 8 0"/><path d="M9.5 8h7"/><path d="M11 12v1M14 12v1M17 12v1M12.5 15.5v1M15.5 15.5v1"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-10-2 2-3 3.5-3 6-1-.5-2-1.5-2-3-2 2-3 4.5-3 7a6 6 0 0 0 6 6z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16V12l2-5h12l2 5v4M3 16h18v3h-3v-1.5H6V19H3z"/><circle cx="7.5" cy="13.5" r=".9"/><circle cx="16.5" cy="13.5" r=".9"/></symbol>
+  <symbol id="i-fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.8"/><path d="M12 10.2C11 6 12 3 14.5 3S17 7 13.6 11M13.6 12.9c3.4 2.5 5 5.4 3.5 7.1s-4.7-.6-5.7-5M10.4 12.9c-4 1.3-7 .7-7.4-1.5s3.4-3.7 7.4-2.3"/></symbol>
+  <symbol id="i-curtain" viewBox="0 0 24 24"><path d="M3 3h18M5 3v18c2.5-3 3.5-9 3.5-18M19 3v18c-2.5-3-3.5-9-3.5-18"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="7" cy="9" r="1.8"/><circle cx="11" cy="5.5" r="1.8"/><circle cx="16" cy="6.5" r="1.8"/><circle cx="18.5" cy="11" r="1.8"/><path d="M8.5 17.5c0-2.5 2-4.5 4-4.5s4 2 4 4.5c0 1.6-1.6 2.3-4 2.3s-4-.7-4-2.3zM3 21 21 3"/></symbol>
+  <symbol id="i-balcony" viewBox="0 0 24 24"><path d="M3 21h18M4 13h16M6 13v8M10 13v8M14 13v8M18 13v8M7 13V4h10v9"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path d="M2 20 9 8l4 6 2.5-3.5L22 20z"/><path d="M7.5 10.5 9 12l1.5-1.5"/></symbol>
+  <symbol id="i-island" viewBox="0 0 24 24"><path d="M2 20c3 0 3-1.5 6-1.5s3 1.5 6 1.5 3-1.5 6-1.5"/><path d="M5 17c1-3 3.5-4.5 7-4.5s6 1.5 7 4.5"/><path d="M12 12.5V6M12 6c-1.5-2-4-2.5-6-1.5M12 6c1.5-2 4-2.5 6-1.5M12 6c0-1.7 1.2-3 3-3.3"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15z"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<nav class="nav" aria-label="Seções do site">
+  <div class="wrap">
+    <div class="nav-top">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark"><svg class="ic"><use href="#i-shell"/></svg></span>
+        <span>Edifício Luma Boechat<small>Temporada em Piúma, ES</small></span>
+      </a>
+      <a class="nav-cta" href="#reservar">Reservar</a>
+    </div>
+    <div class="nav-links">
+      <a href="#apartamento">O apartamento</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#comodidades">Comodidades</a>
+      <a href="#piuma">Piúma</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#localizacao">Localização</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>
+        <span class="line"><span>Férias em Piúma,</span></span>
+        <span class="line"><span>a 10 minutos</span></span>
+        <span class="line"><span class="soft">a pé da praia.</span></span>
+      </h1>
+      <p class="sub">Apartamentos para famílias e grupos no litoral sul do Espírito Santo.</p>
+      <div class="facts">
+        <div class="fact"><div class="fact-ic"><svg class="ic"><use href="#i-users"/></svg></div><div><b>Até 8 pessoas</b><span>2 quartos, 1 suíte</span></div></div>
+        <div class="fact"><div class="fact-ic"><svg class="ic"><use href="#i-bath"/></svg></div><div><b>2 banheiros</b><span>um na suíte</span></div></div>
+        <div class="fact"><div class="fact-ic"><svg class="ic"><use href="#i-car"/></svg></div><div><b>Garagem</b><span>1 vaga por apartamento</span></div></div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-sand" href="#reservar">Consultar disponibilidade</a>
+        <a class="btn btn-ghost" href="#fotos">Ver fotos</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo"><img src="fotos/foto-02.jpg" alt="Sala integrada com cozinha e mesa de jantar"></div>
+    </div>
+  </div>
+</header>
+
+<div class="deal">
+  <div class="wrap">
+    <p>Para reservar com condições especiais e o melhor preço, fale direto com a gente.</p>
+    <a class="btn btn-deep js-wa" href="#"><svg class="ic"><use href="#i-wa"/></svg>Chamar a Patrícia no WhatsApp</a>
+  </div>
+</div>
+
+<section class="section" id="apartamento">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Dois modelos, quatro apartamentos</h2>
+      <p class="lead">Todos têm 2 quartos (1 suíte), 2 banheiros, sala com TV e cozinha completa, para até 8 pessoas. A diferença está na área externa.</p>
+    </div>
+    <div class="panel">
+      <div class="tabs" role="tablist" aria-label="Modelos de apartamento">
+        <button role="tab" id="tab-terreo" aria-controls="apt-terreo" aria-selected="true">Térreo</button>
+        <button role="tab" id="tab-andar" aria-controls="apt-andar" aria-selected="false" tabindex="-1">Primeiro andar</button>
+      </div>
+      <div class="apt" id="apt-terreo" role="tabpanel" aria-labelledby="tab-terreo">
+        <img src="fotos/foto-09.jpg" alt="Área de lazer externa do apartamento térreo" loading="lazy">
+        <div>
+          <span class="unit">2 unidades</span>
+          <h3>Apartamento térreo</h3>
+          <p>Área de lazer própria, para quem não abre mão de um churrasco.</p>
+          <ul>
+            <li><svg class="ic"><use href="#i-fire"/></svg>Churrasqueira na área de lazer</li>
+            <li><svg class="ic"><use href="#i-shower"/></svg>Chuveirão externo</li>
+            <li><svg class="ic"><use href="#i-sun"/></svg>Quintal amplo</li>
+          </ul>
+          <a class="btn btn-deep" href="#reservar" data-apt="Apartamento térreo">Consultar o térreo</a>
+        </div>
+      </div>
+      <div class="apt" id="apt-andar" role="tabpanel" aria-labelledby="tab-andar" hidden>
+        <img src="fotos/foto-18.jpg" alt="Área coberta e garagem do edifício" loading="lazy">
+        <div>
+          <span class="unit">2 unidades</span>
+          <h3>Apartamento primeiro andar</h3>
+          <p>Mais reservado, com varanda para o fim de tarde.</p>
+          <ul>
+            <li><svg class="ic"><use href="#i-balcony"/></svg>Varanda</li>
+            <li class="no"><svg class="ic"><use href="#i-fire"/></svg>Sem churrasqueira</li>
+          </ul>
+          <a class="btn btn-deep" href="#reservar" data-apt="Apartamento primeiro andar">Consultar o primeiro andar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="fotos" style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <h2 style="margin:0">Fotos</h2>
+      </div>
+      <p>Imagens de referência: a disposição e os itens podem variar entre as unidades. Toque numa foto para ampliar.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button class="t"><img src="fotos/foto-02.jpg" alt="Sala e cozinha integradas" loading="lazy"><span>Sala e cozinha integradas</span></button>
+      <button><img src="fotos/foto-01.jpg" alt="Sala de estar com TV" loading="lazy"><span>Sala de estar com TV</span></button>
+      <button><img src="fotos/foto-06.jpg" alt="Vista da sala para a cozinha" loading="lazy"><span>Vista da sala para a cozinha</span></button>
+      <button class="t"><img src="fotos/foto-07.jpg" alt="Mesa de jantar para seis" loading="lazy"><span>Mesa de jantar para seis</span></button>
+      <button><img src="fotos/foto-05.jpg" alt="Bancada da cozinha" loading="lazy"><span>Bancada da cozinha</span></button>
+      <button class="t"><img src="fotos/foto-17.jpg" alt="Quarto de casal" loading="lazy"><span>Quarto de casal</span></button>
+      <button><img src="fotos/foto-16.jpg" alt="Quarto com ventilador de teto" loading="lazy"><span>Quarto com ventilador de teto</span></button>
+      <button><img src="fotos/foto-14.jpg" alt="Segundo quarto" loading="lazy"><span>Segundo quarto</span></button>
+      <button class="t"><img src="fotos/foto-12.jpg" alt="Banheiro com box de vidro" loading="lazy"><span>Banheiro com box de vidro</span></button>
+      <button class="t"><img src="fotos/foto-15.jpg" alt="Segundo banheiro" loading="lazy"><span>Segundo banheiro</span></button>
+      <button><img src="fotos/foto-04.jpg" alt="Cozinha" loading="lazy"><span>Cozinha</span></button>
+      <button class="w"><img src="fotos/foto-18.jpg" alt="Área coberta e garagem" loading="lazy"><span>Área coberta e garagem</span></button>
+      <button><img src="fotos/foto-09.jpg" alt="Área de lazer" loading="lazy"><span>Área de lazer</span></button>
+      <button><img src="fotos/foto-13.jpg" alt="Churrasqueira" loading="lazy"><span>Churrasqueira</span></button>
+      <button><img src="fotos/foto-11.jpg" alt="Quintal" loading="lazy"><span>Quintal</span></button>
+      <button><img src="fotos/foto-10.jpg" alt="Chuveirão" loading="lazy"><span>Chuveirão</span></button>
+      <button><img src="fotos/foto-08.jpg" alt="Área de serviço" loading="lazy"><span>Área de serviço</span></button>
+      <button class="w"><img src="fotos/foto-03.jpg" alt="Fachada do edifício" loading="lazy"><span>Fachada do edifício</span></button>
+    </div>
+
+    <div class="tour">
+      <video controls preload="none" poster="fotos/foto-01.jpg" playsinline aria-label="Vídeo do apartamento">
+        <source src="fotos/video.mp4" type="video/mp4">
+      </video>
+      <div>
+        <h2>Dê uma volta pelo apartamento</h2>
+        <p class="lead">Os ambientes em sequência, do jeito que você vai encontrar ao chegar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="comodidades" style="padding-top:0">
+  <div class="wrap">
+    <div class="amen-wrap">
+      <h2>Comodidades</h2>
+      <div class="amen">
+        <div><svg class="ic"><use href="#i-bed"/></svg>Camas e colchões extras</div>
+        <div><svg class="ic"><use href="#i-pot"/></svg>Geladeira, fogão e utensílios</div>
+        <div><svg class="ic"><use href="#i-wifi"/></svg>Wi-Fi</div>
+        <div><svg class="ic"><use href="#i-fan"/></svg>Ventilador de teto nos quartos</div>
+        <div><svg class="ic"><use href="#i-curtain"/></svg>Cortinas</div>
+        <div class="no"><svg class="ic"><use href="#i-paw"/></svg>Não aceitamos animais</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="piuma" style="padding-top:0">
+  <div class="wrap city">
+    <div>
+      <h2>A capital capixaba das conchas</h2>
+      <p class="lead">Piúma reúne praias tranquilas, natureza, culinária local e o artesanato feito com conchas que deu fama à cidade. Um lugar para desacelerar e reunir a família.</p>
+    </div>
+    <div class="places">
+      <div class="place"><svg class="ic"><use href="#i-wave"/></svg><h3>Praias de Piúma</h3><p>Sol e orla para caminhar.</p></div>
+      <div class="place"><svg class="ic"><use href="#i-mountain"/></svg><h3>Monte Aghá</h3><p>Cartão-postal com vista do litoral.</p></div>
+      <div class="place"><svg class="ic"><use href="#i-island"/></svg><h3>Ilha dos Cabritos</h3><p>Passeio para quem gosta de mar e natureza.</p></div>
+      <div class="place"><svg class="ic"><use href="#i-leaf"/></svg><h3>Ilha do Gambá</h3><p>Caminhadas e belas paisagens.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="avaliacoes" style="padding-top:0">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div>
+        <h2 style="margin:0">Avaliações</h2>
+      </div>
+      <div class="score"><b>4,9</b><div><span class="stars">★★★★★</span><small>9 avaliações publicadas no Google</small></div></div>
+    </div>
+    <div class="reviews" tabindex="0" aria-label="Avaliações de hóspedes">
+      <article class="review"><div class="stars">★★★★★</div><p>Apartamento excelente, conforme as fotos nossa estadia foi muito boa com certeza recomendo e voltarei mais vezes</p><footer><span class="avatar">G</span>Gleidison G.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Ambiente muito familiar, me senti em casa, local aconchegante e completo, perfeito pretendo voltar com certeza</p><footer><span class="avatar">D</span>danielffr</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Perto da praia. Anfitriões muito agradáveis. Muito bom apartamento, com dois banheiros. Tudo limpo.</p><footer><span class="avatar">S</span>Sandra M.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Casa muito aconchegante, quartos muito ventilados, área de lazer ampla.</p><footer><span class="avatar">J</span>Jozilânia E.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Super recomendo! Organização, tudo bem novinho ambiente aconchegante e os proprietários bem prestativos!</p><footer><span class="avatar">L</span>Leo F.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Proprietária super atenciosa. Adoramos a casa. Sempre que der estaremos aí</p><footer><span class="avatar">R</span>Rose H.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Lugar maravilhoso, super acolhedor com tudo que vc precisar pra se estabilizar.</p><footer><span class="avatar">S</span>Sana M.</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>Gostei de ficar aí, ap com 2 banheiros muito bom!</p><footer><span class="avatar">W</span>WiLL77</footer></article>
+      <article class="review"><div class="stars">★★★★☆</div><p>Muito bem organizado. E bem próximo a praia .... recomendo</p><footer><span class="avatar">L</span>Lais S.</footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reservar" style="padding-top:0">
+  <div class="wrap">
+    <div class="book">
+      <div class="offer">
+        <h2>Reserve direto e pague o melhor preço</h2>
+        <p>Sem intermediários: você combina datas e valores direto com quem cuida do apartamento.</p>
+        <ul>
+          <li><svg class="ic"><use href="#i-tag"/></svg>Melhor preço que nas plataformas</li>
+                    <li><svg class="ic"><use href="#i-check"/></svg>Datas e condições combinadas com você</li>
+        </ul>
+        <a class="btn btn-sand js-wa" href="#"><svg class="ic"><use href="#i-wa"/></svg>Falar agora no WhatsApp</a>
+        <div class="host">
+          <span class="avatar">P</span>
+          <div><b>Patrícia</b><small>+55 22 99942-8118</small></div>
+        </div>
+      </div>
+
+      <form class="panel" id="booking" novalidate>
+        <h3>Consultar disponibilidade</h3>
+        <p>O pedido abre no WhatsApp da Patrícia, já preenchido.</p>
+        <div class="fields">
+          <div class="field full"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
+          <div class="field"><label for="f-apt">Apartamento</label>
+            <select id="f-apt" name="apt">
+              <option>Tanto faz</option>
+              <option>Apartamento térreo</option>
+              <option>Apartamento primeiro andar</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-hosp">Hóspedes</label>
+            <select id="f-hosp" name="hospedes">
+              <option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-in">Entrada</label><input type="date" id="f-in" name="entrada" required></div>
+          <div class="field"><label for="f-out">Saída</label><input type="date" id="f-out" name="saida" required></div>
+          <div class="field full"><label for="f-msg">Mensagem (opcional)</label><textarea id="f-msg" name="msg" placeholder="Ex.: vamos com duas crianças e um carro"></textarea></div>
+        </div>
+        <div class="form-error" id="form-error" role="alert"></div>
+        <button class="btn btn-wa" type="submit"><svg class="ic"><use href="#i-wa"/></svg>Enviar pedido pelo WhatsApp</button>
+        <p class="fine">O envio não confirma a reserva. A confirmação é feita pela Patrícia.</p>
+      </form>
+    </div>
+
+    <div class="loc" id="localizacao">
+      <div class="loc-card">
+        <h3 style="font-size:1.4rem">Localização</h3>
+        <div class="row"><svg class="ic"><use href="#i-pin"/></svg><div>R. Celidônio Mazzei, 834<br>Lot. Jardim Maily, Piúma, ES<br>29285-000</div></div>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Celid%C3%B4nio+Mazzei%2C+834%2C+Pi%C3%BAma%2C+ES" target="_blank" rel="noopener">Abrir no Google Maps</a>
+      </div>
+      <div class="map"><iframe title="Mapa: R. Celidônio Mazzei, 834, Piúma, ES" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+Celid%C3%B4nio+Mazzei,+834,+Pi%C3%BAma,+ES&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div><b>Edifício Luma Boechat</b><br>Aluguel para temporada em Piúma, ES</div>
+    <div>Reservas: Patrícia, (22) 99942-8118</div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#" aria-label="Falar com a Patrícia no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-btn lb-close" aria-label="Fechar">✕</button>
+  <button class="lb-btn lb-prev" aria-label="Foto anterior">‹</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" aria-label="Próxima foto">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script>
+  /* ============ CONFIGURAÇÕES: edite aqui ============ */
+  const WHATSAPP = "5522999428118";
+  const SAUDACAO = "Olá, Patrícia! Vim pelo site do Arthur e me interessei pela sua hospedagem.";
+  const MSG_RAPIDA = SAUDACAO + " Gostaria de saber as datas disponíveis e as condições especiais para reservar direto.";
+  /* =================================================== */
+
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const hasGsap = !!(window.gsap && window.ScrollTrigger);
+  const wa = text => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(text);
+  document.querySelectorAll(".js-wa").forEach(a => { a.href = wa(MSG_RAPIDA); a.target = "_blank"; a.rel = "noopener"; });
+
+  /* ---------- Abas das unidades ---------- */
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  function selectTab(tab){
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (hasGsap && !reduce) gsap.from("#" + tab.getAttribute("aria-controls") + " > *", {opacity:0, y:14, duration:.45, stagger:.06, ease:"power2.out"});
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => selectTab(t));
+    t.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { const n = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); selectTab(n); }
+    });
+  });
+  document.querySelectorAll("[data-apt]").forEach(a => a.addEventListener("click", () => { document.getElementById("f-apt").value = a.dataset.apt; }));
+
+  /* ---------- Galeria ---------- */
+  const items = [...document.querySelectorAll("#gallery button")];
+  const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap");
+  let cur = 0, lastFocus = null;
+  function show(i){ cur = (i + items.length) % items.length; const img = items[cur].querySelector("img"); lbImg.src = img.src; lbImg.alt = img.alt; lbCap.textContent = img.alt + " (" + (cur + 1) + " de " + items.length + ")"; }
+  function openLb(i){ lastFocus = document.activeElement; show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb-close").focus(); }
+  function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); }
+  items.forEach((b, i) => b.addEventListener("click", () => openLb(i)));
+  lb.querySelector(".lb-close").onclick = closeLb;
+  lb.querySelector(".lb-prev").onclick = () => show(cur - 1);
+  lb.querySelector(".lb-next").onclick = () => show(cur + 1);
+  lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", e => {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb();
+    if (e.key === "ArrowLeft") show(cur - 1);
+    if (e.key === "ArrowRight") show(cur + 1);
+  });
+  let tx = 0;
+  lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive:true});
+  lb.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); });
+
+  /* ---------- Formulário de reserva ---------- */
+  const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  const iso = today.toISOString().slice(0, 10);
+  const fIn = document.getElementById("f-in"), fOut = document.getElementById("f-out");
+  fIn.min = iso; fOut.min = iso;
+  fIn.addEventListener("change", () => { fOut.min = fIn.value || iso; if (fOut.value && fOut.value <= fIn.value) fOut.value = ""; });
+  const br = d => d.split("-").reverse().join("/");
+  document.getElementById("booking").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, err = document.getElementById("form-error");
+    const nome = f.nome.value.trim();
+    if (!nome) { err.textContent = "Informe seu nome."; f.nome.focus(); return; }
+    if (!f.entrada.value || !f.saida.value) { err.textContent = "Escolha as datas de entrada e saída."; (f.entrada.value ? f.saida : f.entrada).focus(); return; }
+    if (f.saida.value <= f.entrada.value) { err.textContent = "A data de saída precisa ser depois da entrada."; f.saida.focus(); return; }
+    err.textContent = "";
+    const linhas = [
+      SAUDACAO, "",
+      "Nome: " + nome,
+      "Apartamento: " + f.apt.value,
+      "Hóspedes: " + f.hospedes.value,
+      "Entrada: " + br(f.entrada.value),
+      "Saída: " + br(f.saida.value)
+    ];
+    if (f.msg.value.trim()) linhas.push("Mensagem: " + f.msg.value.trim());
+    linhas.push("", "Gostaria de saber a disponibilidade e as condições especiais.");
+    window.open(wa(linhas.join("\n")), "_blank", "noopener");
+  });
+
+  /* ---------- Animações (GSAP) ---------- */
+  if (hasGsap) {
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Menu: destaca a seção que está na tela
+    const links = [...document.querySelectorAll(".nav-links a")];
+    links.forEach(link => {
+      const sec = document.querySelector(link.getAttribute("href"));
+      ScrollTrigger.create({
+        trigger: sec, start: "top 50%", end: "bottom 50%",
+        onToggle: self => {
+          if (!self.isActive) { link.classList.remove("active"); return; }
+          links.forEach(l => l.classList.toggle("active", l === link));
+          const bar = link.parentElement;
+          bar.scrollTo({left: link.offsetLeft - 24, behavior: reduce ? "auto" : "smooth"});
+        }
+      });
+    });
+
+    if (!reduce) {
+      // O momento principal: abertura do topo
+      const tl = gsap.timeline({defaults:{ease:"power3.out"}});
+      tl.from(".hero h1 .line > span", {yPercent:110, duration:1, stagger:.12})
+        .from(".hero .sub", {opacity:0, y:18, duration:.7}, "-=.55")
+        .from(".hero .fact", {opacity:0, y:16, duration:.6, stagger:.08}, "-=.45")
+        .from(".hero .actions .btn", {opacity:0, y:14, duration:.5, stagger:.08}, "-=.4")
+        .from(".hero-photo", {clipPath:"inset(12% 12% 12% 12% round 28px)", opacity:0, duration:1.2, ease:"expo.out"}, .15);
+
+      // Foto do topo com leve paralaxe ao rolar
+      gsap.to(".hero-photo img", {yPercent:-12, ease:"none", scrollTrigger:{trigger:".hero", start:"top top", end:"bottom top", scrub:true}});
+    }
+    window.addEventListener("load", () => ScrollTrigger.refresh());
+  }
+</script>
+</body>
+</html>
